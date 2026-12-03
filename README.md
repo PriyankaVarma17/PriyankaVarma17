@@ -1,6 +1,6 @@
 # Hi, I'm Priyanka 👋
 
-**Junior Data Scientist / Data Analyst based in Sydney, Australia**
+**Junior Data Scientist based in Sydney, Australia**
 
 I recently completed my **Bachelor of Data Science at SP Jain School of Global Management**. I enjoy turning messy data into clear insights that help businesses make better decisions, especially in finance, insurance and customer analytics.
 
