@@ -1,13 +1,6 @@
 # Hi, I'm Priyanka
 
-**Junior Data Scientist based in Sydney, Australia**
-
-I recently completed my **Bachelor of Data Science at SP Jain School of Global Management**. I enjoy turning messy data into clear insights that help businesses make better decisions, especially in finance, insurance and customer analytics.
-
-- **Data Analyst Intern, Loan Options AI (Sydney):** analysed five years of historical customer data to estimate customer lifetime value and identified high-value customer segments, presenting the findings in a report
-- **Wroclaw University of Economics:** built an AI assistant using OpenAI APIs and Qdrant for vector search
-- Building my portfolio with public datasets in Python, R and SQL
-- 485 Graduate visa with full work rights, available immediately
+**Data Scientist based in Sydney, Australia**
 
 ## Skills
 **Languages:** Python · SQL · R  
